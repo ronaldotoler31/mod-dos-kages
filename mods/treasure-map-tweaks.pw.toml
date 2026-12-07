@@ -1,0 +1,13 @@
+name = "Treasure Map Tweaks"
+filename = "treasure_map_tweaks-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "139e8495eb26333156cd39d87c4edd4a6a0cfc2a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8759357
+project-id = 1672132

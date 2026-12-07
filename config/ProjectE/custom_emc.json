@@ -1,0 +1,13 @@
+{
+  "comment": "Use the in-game commands to edit this file",
+  "entries": [
+    {
+      "item": "oritech:nickel_ingot",
+      "emc": 1017
+    },
+    {
+      "item": "oritech:platinum_ingot",
+      "emc": 4095
+    }
+  ]
+}

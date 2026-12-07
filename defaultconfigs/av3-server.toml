@@ -1,0 +1,108 @@
+[antiGrief]
+	# Restore blocks destroyed by bending skills. When on, a bent block leaves an invisible
+	# placeholder that holds the gap and puts the block back after the delay. When off,
+	# bending destroys blocks outright.
+	restoreDestroyedBlocks = true
+	# Seconds after a block is bent before it is restored. Bending it again restarts the timer.
+	# Default: 30
+	# Range: 0 ~ 3600
+	restorationDelaySeconds = 30
+
+[combat]
+	# Health damage during one encounter needed to be under pressure (2 damage = 1 heart).
+	# An encounter ends after 15 seconds without dealing or receiving damage.
+	# Default: 4.0
+	# Range: 0.1 ~ 100000.0
+	pressureDamageThreshold = 4.0
+	# Include damage dealt as well as received towards pressure. Default: received only.
+	pressureCountsDealtDamage = false
+
+[chi]
+	# All the chi a bender has. Spending chi uses it up, and it regenerates slowly.
+	# Default: 80.0
+	# Range: 0.0 ~ 100000.0
+	maxTotal = 80.0
+	# The most chi a bender can spend at once, before any combo bonus. It never drops while
+	# spending, only when total chi falls below it.
+	# Default: 10.0
+	# Range: 0.0 ~ 100000.0
+	baseAvailable = 10.0
+	# Total chi regenerated per second.
+	# Default: 0.75
+	# Range: 0.0 ~ 100000.0
+	totalRegenPerSecond = 0.75
+	# How fast extra available chi (e.g. from combos) fades back to the base, per second.
+	# Default: 2.0
+	# Range: 0.0 ~ 100000.0
+	bonusDecayPerSecond = 2.0
+	# Ticks after extra available chi was last added before it starts fading (20 ticks = 1 second).
+	# Default: 40
+	# Range: 0 ~ 72000
+	bonusDecayDelayTicks = 40
+
+[avatarCycle]
+	# Real-time hours a player avatar can stay offline before the avatar cycle moves on without them.
+	# 0 disables the timeout. Not used in singleplayer (unless opened to LAN).
+	# Default: 48
+	# Range: 0 ~ 87600
+	avatarOfflineTimeoutHours = 0
+	# Element level the avatar needs in an element before benders of the next element in their
+	# cycle will offer the quest to learn it.
+	# Default: 5
+	# Range: 0 ~ 1000
+	avatarMasteryLevel = 5
+	# Singleplayer (not open to LAN) only. If false, the player is always the avatar, even after
+	# dying. If true, dying loses the avatar like in multiplayer: the cycle continues, an NPC
+	# avatar is born for the next element, and the player only becomes the avatar again when the
+	# cycle comes back round to their element.
+	singleplayerLoseAvatarOnDeath = false
+
+[villageBenders]
+	# Bender NPCs move into villages (near players) to guard them from monsters.
+	# Always off with MCA installed, where MCA villagers are the village benders.
+	enabled = true
+	# How many benders arrive at a village at a time. A new group only comes once the last one is gone.
+	# Default: 2
+	# Range: 1 ~ 8
+	perVillage = 2
+	# Seconds of game time after a village's benders are all gone before new ones arrive
+	# (1200 = one in-game day).
+	# Default: 1200
+	# Range: 0 ~ 864000
+	respawnDelaySeconds = 1200
+
+[airSphere]
+	# Air sphere: if false (default), it catches anything not in the entity type tag
+	# av3:air_sphere_uncatchable. If true, it only catches what's in av3:air_sphere_catchable
+	# (and still never what's in the uncatchable tag). Both tags can be changed with a datapack.
+	whitelistMode = false
+	# Air sphere: the largest entity it can catch, as its hitbox width or height in blocks
+	# (arrows 0.5, chickens 0.7, players 1.8). The default fits projectiles, items and small mobs.
+	# Default: 1.0
+	# Range: 0.1 ~ 16.0
+	maxCatchSize = 1.0
+	# Air sphere: whether it can catch other players (never ones in creative or spectator).
+	catchPlayers = true
+
+[skyBison]
+	# Whether sky bison spawn naturally in the world. Spawn eggs and commands still work.
+	wildSpawning = true
+	# Whether sky bison breed on their own over time. Feeding them to breed still works.
+	autoBreeding = true
+	# Sky bison: ticks between passive heals (20 ticks = 1 second). 0 turns passive healing off.
+	# Default: 100
+	# Range: 0 ~ 72000
+	passiveHealIntervalTicks = 100
+	# Sky bison: health restored by each passive heal (2 health = 1 heart).
+	# Default: 1.0
+	# Range: 0.0 ~ 1024.0
+	passiveHealAmount = 1.0
+	# Sky bison: foods a hurt, tamed bison eats to heal when a player uses one on it.
+	# Entries are item ids (minecraft:apple) or item tags (#c:crops/wheat), optionally followed
+	# by =amount for how much health it restores (minecraft:hay_block=20). Without an amount,
+	# skyBison.foodHealAmount is used.
+	healingFoods = ["minecraft:apple", "minecraft:melon_slice", "minecraft:carrot", "minecraft:wheat=2", "minecraft:sweet_berries", "minecraft:hay_block=18"]
+	# Sky bison: health restored by a healing food with no amount of its own.
+	# Default: 4.0
+	# Range: 0.0 ~ 1024.0
+	foodHealAmount = 4.0

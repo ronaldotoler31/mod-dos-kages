@@ -1,0 +1,9 @@
+packwiz.exe
+*.ps1
+falhas.txt
+*.zip
+*.mrpack
+.gitignore
+.gitattributes
+.packwizignore
+README.md

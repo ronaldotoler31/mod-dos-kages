@@ -1,0 +1,13 @@
+name = "Virskorj Bleach Mod"
+filename = "Bleach-Mod-3.0.0-neoforge-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5bd21503efcf1aeed141fe05e2dacaab1659cedf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9495945
+project-id = 1622577

@@ -1,0 +1,13 @@
+name = "mod dos kages"
+author = "Ronaldo"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ff7582d1fd222aae664e4447db8e480a5dcb1196fdad66edfc670010bb332db6"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
