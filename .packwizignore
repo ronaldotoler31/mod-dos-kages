@@ -1,5 +1,7 @@
 packwiz.exe
 *.ps1
+*.sh
+*.bat
 falhas.txt
 *.zip
 *.mrpack
@@ -7,3 +9,4 @@ falhas.txt
 .gitattributes
 .packwizignore
 README.md
+server/
